@@ -1,0 +1,12 @@
+Distribución: Reparto de un producto desde 
+un punto hasta otro en donde se vende (RAE, 2026)
+
+Cadena: Sucesión de elementos enlazados. (RAE, 2026)
+
+Cadena de Distribución: Unión de procesos, personas, empresas
+y medios que intervienen para que un producto llegue
+desde el fabricante al punto de venta final.
+
+Cadena de distribución de papa: Unión de procesos, personas, empresas
+y medios que intervienen para que la papa llegue
+desde el cultivo hasta al punto de venta final.

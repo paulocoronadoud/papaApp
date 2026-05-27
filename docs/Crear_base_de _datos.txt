@@ -1,0 +1,19 @@
+Una base de datos es un lugar para almacenar registros en un 
+formato definido.
+
+Las bases de datos relacionales guardan los datos en tablas.
+
+1. Voy a utilizar la base de datos postgresql
+Clave: postgres
+
+1.1. Campos (datos, columnas, propiedades) de la tabla Agricultor
+id: Identificador único del registro
+cédula: Número de identidad
+nombre: Nombre Completo del Agricultor
+área: Área de papa lista para cosechar
+cultivo: Variedad de papa cultivada
+inversión: Dinero invertido en dólares
+fecha: Fecha inicial de siembra
+ubicación_cultivo: Polígono georreferenciado de ubicación
+
+OK
